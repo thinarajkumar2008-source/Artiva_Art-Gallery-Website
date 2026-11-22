@@ -34,6 +34,39 @@ app.use('/api/products', productRoutes);
 app.use('/api/orders', orderRoutes);
 app.use('/api/contact', contactRoutes);
 
+// FAQ and Review APIs
+app.get('/api/faq', (req, res) => {
+  res.json({
+    status: 'success',
+    data: [
+      {
+        question: 'What makes ARTIVA handmade creations unique?',
+        answer: 'Each piece is individually hand-formed, painted, and glazed by independent artists without mass molds.'
+      },
+      {
+        question: 'What are active promotional coupon codes?',
+        answer: 'Use ARTIVA10 for 10% off any order, or CREATIVE50 for ₹50 off orders over ₹499.'
+      },
+      {
+        question: 'How are fragile clay sculptures packed?',
+        answer: 'Packed in multi-layer shock-absorbent cushioning and rigid archival presentation boxes.'
+      }
+    ]
+  });
+});
+
+app.get('/api/reviews', (req, res) => {
+  res.json({
+    status: 'success',
+    count: 3,
+    data: [
+      { name: 'Aditi Sharma', rating: 5, comment: 'Breathtaking quality & detail! Arrived safely in an archival box.' },
+      { name: 'Karan Mehra', rating: 5, comment: 'Authentic handmade masterpiece. Beautiful water-resistant glaze.' },
+      { name: 'Siddharth V.', rating: 5, comment: 'The dragon charm and canvas exceeded expectations.' }
+    ]
+  });
+});
+
 // Fallback error handler
 app.use((err, req, res, next) => {
   console.error('API Error:', err.message);

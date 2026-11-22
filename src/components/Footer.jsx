@@ -18,7 +18,7 @@ const Footer = () => {
                 />
               </div>
               <div className="logo-text-group">
-                <span className="logo-title font-editorial" style={{ color: '#FFFFFF', WebkitTextFillColor: '#FFFFFF' }}>ARTIVA</span>
+                <span className="logo-title font-editorial" style={{ color: '#FFFFFF', WebkitTextFillColor: '#FFFFFF' }}>ARTIVA 3D</span>
                 <span className="logo-subtitle" style={{ color: 'var(--champagne-gold)', letterSpacing: '0.16em' }}>ART BEYOND IMAGINATION</span>
               </div>
             </Link>
@@ -60,6 +60,8 @@ const Footer = () => {
               <li><Link to="/shop">Shop All Products</Link></li>
               <li><Link to="/favorites">My Wishlist</Link></li>
               <li><Link to="/orders">Order Tracking</Link></li>
+              <li><Link to="/faq">Frequently Asked Questions</Link></li>
+              <li><Link to="/profile">Collector Profile</Link></li>
               <li><Link to="/about">About Our Story</Link></li>
               <li><Link to="/contact">Customer Support</Link></li>
               <li><Link to="/login">Account Portal</Link></li>

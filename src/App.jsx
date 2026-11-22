@@ -29,6 +29,8 @@ import About from './pages/About';
 import Contact from './pages/Contact';
 import Login from './pages/Login';
 import Register from './pages/Register';
+import Profile from './pages/Profile';
+import FAQ from './pages/FAQ';
 import NotFound from './pages/NotFound';
 
 // Scroll to top helper on navigation
@@ -76,8 +78,10 @@ function App() {
                   {/* Institutional & Auth */}
                   <Route path="/about" element={<About />} />
                   <Route path="/contact" element={<Contact />} />
+                  <Route path="/faq" element={<FAQ />} />
                   <Route path="/login" element={<Login />} />
                   <Route path="/register" element={<Register />} />
+                  <Route path="/profile" element={<Profile />} />
 
                   {/* 404 Catch-All */}
                   <Route path="*" element={<NotFound />} />

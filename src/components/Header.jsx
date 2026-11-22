@@ -102,7 +102,7 @@ const Header = () => {
               />
             </div>
             <div className="logo-text-group">
-              <span className="logo-title font-editorial">ARTIVA</span>
+              <span className="logo-title font-editorial">ARTIVA 3D</span>
               <span className="logo-subtitle">ART BEYOND IMAGINATION</span>
             </div>
           </Link>
@@ -219,7 +219,7 @@ const Header = () => {
             {user ? (
               <div className="user-profile-badge">
                 <Link
-                  to="/orders"
+                  to="/profile"
                   className="action-icon-btn user-avatar-btn"
                   title={`Signed in as ${user.name}`}
                 >
